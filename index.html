@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Talleres extracurriculares Colegio Logosófico González Pecotche. 
+    </title>
+    <meta name="description" content="Colegio Logosófico Bs As - Conoce la oferta de nuestros talleres extracurriculares.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta name="keywords" content="Colegio Logosófico Bs As, talleres extracurriculares.">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <script src="https://kit.fontawesome.com/ccba47cd8a.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  </head>
+  <!-- https://assets.digitalhouse.com/content/ar/sch/thumbnail.png   <i class="fas fa-search" aria-hidden="true"></i> -->
+  <body>
+    
+<header>
+<h1> Elección de Talleres 2026</h1>
+<p>¡Descubrí la alternativa que mejor se adecúe a tus intereses!</p>
+
+</header>
+<nav>
+  <ul>
+    <li> <a href="#buscador">Buscador </a> </li>
+      <li><a href="#talleresFiltrados">Filtro </a></li>
+        <li><a href="#incripciòn">Inscripción </a></li>
+        </ul>
+      </nav>
+<main>
+ <section id="buscador">
+  <h2> Nuestros Talleres</h2>
+<select id="talleresBase">
+  <option value="Taller de Actuación">Taller de Actuación</option>
+  <option value="Club de Lectores y Escritores">Club de Lectores y Escritores</option>
+  <option value="Taller de Cocina y Cultura (1er y 2do año)">Taller de Cocina y Cultura (1er y 2do año)</option>
+  <option value="Taller de Cocina y Cultura (3er, 4to y 5to año)">Taller de Cocina y Cultura (3er, 4to y 5to año)</option>
+  <option value="Taller de Portugués">Taller de Portugués</option>
+  <option value="Taller de Radio y Podcast">Taller de Radio y Podcast</option>
+  <option value="Taller de Cine y Video">Taller de Cine y Video</option>
+  <option value="Taller de Ajedrez">Taller de Ajedrez</option>
+  <option value="Taller de Diseño">Taller de Diseño</option>
+  <option value="Taller de Ensamble Musical (3ero, 4to y 5to año)">Taller de Ensamble Musical (3ero, 4to y 5to año)</option>
+</select>
+<button onclick="buscarTaller()"> <i class="fas fa-search" aria-hidden="true"></i> </button>
+
+  <div class="cuerpo">
+  <h2 id="encabezado">---</h2>
+  <p id="parrafoDescripcion">---</p>
+  </div> 
+  <img id="imagen" src="https://assets.digitalhouse.com/content/ar/sch/thumbnail.png" alt="foto sin contenido">
+ </section>
+
+
+ <section id="talleresFiltrados">
+<h2>Filtro</h2>
+<p>Conoce los días donde se encuentra cada taller.</p>
+<div>
+<select id="diasTaller">
+  <option value="Lunes"> Lunes </option>
+  <option value="Miércoles"> Miércoles </option>
+</select>
+<button onclick ="filtrarTaller()"><i class="fas fa-search" aria-hidden="true"></i></button>
+ <ul id="lista-talleres">
+ </ul>
+ 
+</div>
+ </section>
+ 
+ <section id="incripciòn">
+ <h2> Inscribite en el Taller </h2>
+ <p>Deberás elegir <b> tres talleres distintos. </b> Semana de inicio <span> 16 de marzo</span>. </p>
+ <div>
+<label for="nombre">Nombre:</label>
+<input type="text" id="nombre">
+<label for="apellido">Apellido:</label>
+<input type="text" id="apellido">
+<label for="ano">Año:</label>
+<input type="number" id="ano" min="1" max="5">
+<label for="tallerBaseDos">Taller elegido:</label>
+  <select id="tallerBaseDos">
+    <option value="Taller de Actuación">Taller de Actuación</option>
+    <option value="Club de Lectores y Escritores">Club de Lectores y Escritores</option>
+    <option value="Taller de Cocina y Cultura (1er y 2do año)">Taller de Cocina y Cultura (1er y 2do año)</option>
+    <option value="Taller de Cocina y Cultura (3er, 4to y 5to año)">Taller de Cocina y Cultura (3er, 4to y 5to año)</option>
+    <option value="Taller de Portugués">Taller de Portugués</option>
+    <option value="Taller de Radio y Podcast">Taller de Radio y Podcast</option>
+    <option value="Taller de Cine y Video">Taller de Cine y Video</option>
+    <option value="Taller de Ajedrez">Taller de Ajedrez</option>
+    <option value="Taller de Diseño">Taller de Diseño</option>
+    <option value="Taller de Ensamble Musical (3ero, 4to y 5to año)">Taller de Ensamble Musical (3ero, 4to y 5to año)</option>
+  </select>
+  <label for="tallerBaseTres">Taller alternativo 1:</label>
+  <select id="tallerBaseTres">
+    <option value="Taller de Actuación">Taller de Actuación</option>
+    <option value="Club de Lectores y Escritores">Club de Lectores y Escritores</option>
+    <option value="Taller de Cocina y Cultura (1er y 2do año)">Taller de Cocina y Cultura (1er y 2do año)</option>
+    <option value="Taller de Cocina y Cultura (3er, 4to y 5to año)">Taller de Cocina y Cultura (3er, 4to y 5to año)</option>
+    <option value="Taller de Portugués">Taller de Portugués</option>
+    <option value="Taller de Radio y Podcast">Taller de Radio y Podcast</option>
+    <option value="Taller de Cine y Video">Taller de Cine y Video</option>
+    <option value="Taller de Ajedrez">Taller de Ajedrez</option>
+    <option value="Taller de Diseño">Taller de Diseño</option>
+    <option value="Taller de Ensamble Musical (3ero, 4to y 5to año)">Taller de Ensamble Musical (3ero, 4to y 5to año)</option>
+  </select>
+  <label for="tallerBaseCuatro">Taller alternativo 2:</label>
+  <select id="tallerBaseCuatro">
+    <option value="Taller de Actuación">Taller de Actuación</option>
+    <option value="Club de Lectores y Escritores">Club de Lectores y Escritores</option>
+    <option value="Taller de Cocina y Cultura (1er y 2do año)">Taller de Cocina y Cultura (1er y 2do año)</option>
+    <option value="Taller de Cocina y Cultura (3er, 4to y 5to año)">Taller de Cocina y Cultura (3er, 4to y 5to año)</option>
+    <option value="Taller de Portugués">Taller de Portugués</option>
+    <option value="Taller de Radio y Podcast">Taller de Radio y Podcast</option>
+    <option value="Taller de Cine y Video">Taller de Cine y Video</option>
+    <option value="Taller de Ajedrez">Taller de Ajedrez</option>
+    <option value="Taller de Diseño">Taller de Diseño</option>
+    <option value="Taller de Ensamble Musical (3ero, 4to y 5to año)">Taller de Ensamble Musical (3ero, 4to y 5to año)</option>
+  </select>
+  <p id="parrafoResultado"></p>
+ </div>
+ <button onclick="inscribir()">Enviar</button>
+ </section> 
+<iframe name="frameSheets" style="display:none;"></iframe>
+        <form id="formSheets" method="POST"
+target="frameSheets"
+action="https://script.google.com/macros/s/AKfycbwP-6e-0SEyYMMMnHmh7lBWmiPS2T__pM4HEDKQvuLv44ogOlI04WUJ2gECsZEzjkwvDA/exec">
+
+<input type="hidden" name="nombre" id="f_nombre">
+<input type="hidden" name="apellido" id="f_apellido">
+<input type="hidden" name="ano" id="f_ano">
+<input type="hidden" name="taller1" id="f_taller1">
+<input type="hidden" name="taller2" id="f_taller2">
+<input type="hidden" name="taller3" id="f_taller3">
+
+</form>
+
+
+
+</main>  
+   
+<footer>
+<p>Desarrollado por: Leandro de Souza y por los alumnos: Juan Sebastián Del Moral, Juana Passadore, Lucía Pelayo, Lautaro Caminos y Sol Juhant || Colegio Logosófico González Pecotche || Buenos Aires, 2025.</p>
+
+</footer>
+
+    <script  src="script.js"></script>
+  </body>
+</html>
